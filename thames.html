@@ -155,7 +155,7 @@ const View = () => [
             padding: 1rem;
             background-color: white;
             border: solid black 1px;
-        `}, `${Math.round((Math.max(...ds) - Math.min(...ds)) * 10) / 10}km`)
+        `}, `${(Math.round((Math.max(...ds) - Math.min(...ds)) * 10) / 10) * 1.60934}km`)
         : m('', '')
 ]
 render = ()=>m.render(document.getElementById('app'), {children: View()})
